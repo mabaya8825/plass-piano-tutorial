@@ -16,7 +16,6 @@ const lessons=[{title:'Five-finger warm-up',cat:'Beginner Lessons',desc:'Right h
 {"title":"First little recital","cat":"Beginner Lessons","notes":"C4 E4 G4 F4 E4 D4 C4","desc":"Practice slowly with relaxed fingers and an even pulse.","beats":[1,1,1,1,1,1,2]},
 {"title":"Rain Rain Go Away","cat":"Children’s Music","notes":"G4 E4 G4 G4 E4 G4 E4 A4 G4 G4 E4","desc":"Short traditional or original children's melody.","beats":[1,1,1,1,1,1,1,1,1,1,2]},
 {"title":"Old MacDonald opening","cat":"Children’s Music","notes":"C4 C4 C4 G4 A4 A4 G4 E4 E4 D4 D4 C4","desc":"Short traditional or original children's melody.","beats":[1,1,1,1,1,1,1,1,1,1,1,2]},
-{"title":"Baa Baa Black Sheep opening","cat":"Children’s Music","notes":"C4 C4 G4 G4 A4 A4 A4 A4 G4","desc":"Short traditional or original children's melody.","beats":[1,1,1,1,1,1,1,1,2]},
 {"title":"Little Duck Parade","cat":"Children’s Music","notes":"C4 E4 E4 G4 F4 D4 D4 C4","desc":"Short traditional or original children's melody.","beats":[1,1,1,1,1,1,1,2]},
 {"title":"Cloud Boat","cat":"Children’s Music","notes":"E4 G4 A4 G4 E4 D4 C4","desc":"Short traditional or original children's melody.","beats":[1,1,1,1,1,1,2]},
 {"title":"Sleepy Kitten","cat":"Children’s Music","notes":"G4 E4 D4 C4 E4 D4 C4","desc":"Short traditional or original children's melody.","beats":[1,1,1,1,1,1,2]},
